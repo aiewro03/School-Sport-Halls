@@ -1,0 +1,8 @@
+{
+  "name": "SchoolSport Halls",
+  "description": "A prototype web app to find and request bookings for indoor training facilities in public schools and community centers. Discover halls, check availability, and contact managers easily.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
